@@ -55,6 +55,29 @@ SLO, p99, taxa de admissão e profundidade de fila em painel; **alarme em `overs
 switch que pausa a admissão sem tocar pedidos pagos. Anti-fraude limita por CPF, conta, dispositivo
 e cartão, com revisão pós-compra.
 
+## Fila, mensageria e posição: três coisas diferentes
+
+| O que | Onde vive | Por quê |
+|---|---|---|
+| **Posição do fã** | Redis sorted set, uma por evento | É estado consultável: `ZRANK` em O(log N), leitura em massa, score aleatório na janela |
+| **Admissão** | Token de admissão + fila de checkout | Trabalho pendente de verdade: o *drain loop* publica na taxa que o downstream aguenta |
+| **Eventos de pedido e pagamento** | Outbox → Kafka | Entrega durável e fan-out (e-mail, faturamento, antifraude, BI) |
+
+Guardar a posição num broker (Kafka, SQS, Rabbit) parece natural e não é: fila de mensagem serve
+para trabalho consumido uma vez, não para 300 mil clientes perguntando "qual é a minha posição".
+Quem responde isso é o índice ordenado, não o broker.
+
+## Quem cai e volta não perde o lugar
+
+- A posição **não está na conexão HTTP**: está no bilhete assinado (cookie `HttpOnly`) e no
+  servidor. F5, troca de aba, Wi-Fi caindo, celular trocando de rede → retoma a mesma posição.
+- Posição via SSE com `Last-Event-ID`; se o stream não volta, fallback automático para polling.
+- Depois de admitido, o token vale 10 min e é *bearer*: cair não zera a vez — a reserva só nasce
+  no checkout.
+- Token vencido sem compra → o fã volta para a fila com o **mesmo bilhete**, sem reiniciar a
+  contagem.
+- N abas, dois dispositivos e guia anônima da mesma conta = **um lugar só** (limite por identidade).
+
 ## Dimensionamento
 
 | Grandeza | Conta | Resultado |
