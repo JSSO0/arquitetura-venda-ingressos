@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1840" viewBox="0 0 1240 1840" font-family="Segoe UI, Inter, Helvetica Neue, Arial, sans-serif">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker></defs>
+<rect width="1240" height="1840" fill="#ffffff"/>
+<text x="40" y="54" font-size="26" font-weight="700" fill="#0f172a">Venda de ingressos — show de rock no Rio</text>
+<text x="40" y="80" font-size="13.5" fill="#64748b">70 mil ingressos · 5 milhões de acessos no primeiro minuto · zero oversell · fila justa</text>
+<rect x="24" y="112" width="1192" height="210" rx="16" fill="#fcfcfd" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="44" y="138" font-size="12" font-weight="600" letter-spacing="1.3" fill="#64748b">1 · CLIENTES E BORDA</text>
+<rect x="60" y="160" width="300" height="86" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.6"/>
+<text x="210.0" y="200.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Fã</text>
+<text x="210.0" y="219.0" text-anchor="middle" font-size="11.5" fill="#334155">web 3G–5G · app · N abas</text>
+<rect x="60" y="260" width="300" height="58" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="210.0" y="286.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Bot farm / scalper</text>
+<text x="210.0" y="305.0" text-anchor="middle" font-size="11.5" fill="#334155">bloqueado ou limitado no WAF</text>
+<rect x="430" y="160" width="330" height="92" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.6"/>
+<text x="595.0" y="195.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">WAF · rate limit · anti-bot</text>
+<text x="595.0" y="214.0" text-anchor="middle" font-size="11.5" fill="#334155">fingerprint · prova de trabalho</text>
+<text x="595.0" y="230.0" text-anchor="middle" font-size="11.5" fill="#334155">CAPTCHA adaptativo · por identidade</text>
+<rect x="430" y="270" width="330" height="48" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.6"/>
+<text x="595.0" y="299.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">API Gateway / Load balancer</text>
+<rect x="840" y="160" width="300" height="92" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.6"/>
+<text x="990.0" y="195.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">CDN</text>
+<text x="990.0" y="214.0" text-anchor="middle" font-size="11.5" fill="#334155">estáticos + mapa de assentos</text>
+<text x="990.0" y="230.0" text-anchor="middle" font-size="11.5" fill="#334155">cache read-only</text>
+<path d="M 360 203 L 430 203" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="395" y="195" text-anchor="middle" font-size="10.5" fill="#475569">HTTPS</text>
+<path d="M 360 289 L 400 289 L 400 237 L 430 237" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M 210 160 L 210 100 L 990 100 L 990 160" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="600" y="94" text-anchor="middle" font-size="10.5" fill="#475569">página + mapa</text>
+<path d="M 595 252 L 595 270" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="24" y="342" width="1192" height="300" rx="16" fill="#fcfcfd" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="44" y="368" font-size="12" font-weight="600" letter-spacing="1.3" fill="#64748b">2 · SALA DE ESPERA — O PICO MORRE AQUI</text>
+<rect x="60" y="404" width="300" height="132" rx="10" fill="#fff7ed" stroke="#f97316" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="210.0" y="451.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Regra de justiça</text>
+<text x="210.0" y="470.0" text-anchor="middle" font-size="11.5" fill="#334155">entra na janela de 10 min</text>
+<text x="210.0" y="486.0" text-anchor="middle" font-size="11.5" fill="#334155">ordem sorteada, não por banda</text>
+<text x="210.0" y="502.0" text-anchor="middle" font-size="11.5" fill="#334155">token sai no ritmo do PSP</text>
+<text x="60" y="578" font-size="11.5" font-style="italic" fill="#78716c">estoque = 0 → a fila passa a</text>
+<text x="60" y="594" font-size="11.5" font-style="italic" fill="#78716c">SOLD_OUT (informa, não é erro)</text>
+<rect x="430" y="392" width="330" height="92" rx="10" fill="#fff7ed" stroke="#f97316" stroke-width="1.6"/>
+<text x="595.0" y="427.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Waiting room</text>
+<text x="595.0" y="446.0" text-anchor="middle" font-size="11.5" fill="#334155">bilhete estável (cookie assinado)</text>
+<text x="595.0" y="462.0" text-anchor="middle" font-size="11.5" fill="#334155">posição via SSE · 300k sessões</text>
+<rect x="430" y="514" width="330" height="84" rx="10" fill="#fff7ed" stroke="#f97316" stroke-width="1.6"/>
+<text x="595.0" y="545.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Drain loop</text>
+<text x="595.0" y="564.0" text-anchor="middle" font-size="11.5" fill="#334155">admissão = f(PSP, checkout)</text>
+<text x="595.0" y="580.0" text-anchor="middle" font-size="11.5" fill="#334155">AIMD · 500–1.000 tokens/s</text>
+<rect x="840" y="392" width="300" height="92" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+<text x="990.0" y="427.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Redis — fila</text>
+<text x="990.0" y="446.0" text-anchor="middle" font-size="11.5" fill="#334155">sorted set por evento</text>
+<text x="990.0" y="462.0" text-anchor="middle" font-size="11.5" fill="#334155">score = sorteio na janela</text>
+<rect x="840" y="514" width="300" height="84" rx="10" fill="#fff7ed" stroke="#f97316" stroke-width="1.6"/>
+<text x="990.0" y="545.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Token de admissão</text>
+<text x="990.0" y="564.0" text-anchor="middle" font-size="11.5" fill="#334155">JWT 10 min · uso único</text>
+<text x="990.0" y="580.0" text-anchor="middle" font-size="11.5" fill="#334155">vinculado ao bilhete</text>
+<path d="M 595 318 L 595 392" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="604" y="357" text-anchor="start" font-size="10.5" fill="#475569">entra antes da abertura</text>
+<path d="M 760 422 L 840 422" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="800" y="414" text-anchor="middle" font-size="10.5" fill="#475569">enfileira</text>
+<path d="M 840 462 L 760 462" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="800" y="476" text-anchor="middle" font-size="10.5" fill="#475569">posição</text>
+<path d="M 595 484 L 595 514" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 760 528 L 840 478" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="800" y="510" text-anchor="middle" font-size="10.5" fill="#475569">ordem</text>
+<path d="M 990 598 L 990 630 L 595 630 L 595 704" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="700" y="624" text-anchor="middle" font-size="10.5" fill="#475569">admitido · token JWT</text>
+<rect x="24" y="662" width="1192" height="270" rx="16" fill="#fcfcfd" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="44" y="688" font-size="12" font-weight="600" letter-spacing="1.3" fill="#64748b">3 · CHECKOUT — SOMENTE QUEM FOI ADMITIDO</text>
+<rect x="430" y="704" width="330" height="92" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+<text x="595.0" y="739.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Purchase API</text>
+<text x="595.0" y="758.0" text-anchor="middle" font-size="11.5" fill="#334155">stateless · autoscale</text>
+<text x="595.0" y="774.0" text-anchor="middle" font-size="11.5" fill="#334155">valida token · idempotente</text>
+<rect x="430" y="824" width="330" height="78" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.6"/>
+<text x="595.0" y="860.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Reservation service</text>
+<text x="595.0" y="879.0" text-anchor="middle" font-size="11.5" fill="#334155">reserva + lease de 10 min</text>
+<rect x="840" y="704" width="300" height="92" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+<text x="990.0" y="739.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Mapa de assentos</text>
+<text x="990.0" y="758.0" text-anchor="middle" font-size="11.5" fill="#334155">read-only · cache</text>
+<text x="990.0" y="774.0" text-anchor="middle" font-size="11.5" fill="#334155">valida de novo na reserva</text>
+<rect x="60" y="704" width="300" height="120" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="210.0" y="745.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Ciclo do pedido</text>
+<text x="210.0" y="764.0" text-anchor="middle" font-size="11.5" fill="#334155">RESERVED → PAYING → PAID</text>
+<text x="210.0" y="780.0" text-anchor="middle" font-size="11.5" fill="#334155">→ ISSUED</text>
+<text x="210.0" y="796.0" text-anchor="middle" font-size="11.5" fill="#334155">EXPIRED · CANCELLED · REFUNDED</text>
+<path d="M 595 796 L 595 824" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 840 750 L 760 750" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="800" y="742" text-anchor="middle" font-size="10.5" fill="#475569">lê mapa</text>
+<path d="M 760 862 L 790 862 L 790 1210 L 700 1210 L 700 1312" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="798" y="856" text-anchor="start" font-size="10.5" fill="#475569">cria pedido</text>
+<rect x="24" y="952" width="1192" height="300" rx="16" fill="#fcfcfd" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="44" y="978" font-size="12" font-weight="600" letter-spacing="1.3" fill="#64748b">4 · ESTOQUE — ZERO OVERSELL POR CONSTRUÇÃO</text>
+<rect x="60" y="992" width="300" height="140" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 5"/>
+<text x="210.0" y="1043.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Invariante</text>
+<text x="210.0" y="1062.0" text-anchor="middle" font-size="11.5" fill="#334155">vendidos + reservados</text>
+<text x="210.0" y="1078.0" text-anchor="middle" font-size="11.5" fill="#334155">≤ capacidade (por setor)</text>
+<text x="210.0" y="1094.0" text-anchor="middle" font-size="11.5" fill="#334155">2 barreiras + reconciliação</text>
+<rect x="430" y="992" width="330" height="92" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+<text x="595.0" y="1027.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Postgres — ledger</text>
+<text x="595.0" y="1046.0" text-anchor="middle" font-size="11.5" fill="#334155">2ª barreira: confirma</text>
+<text x="595.0" y="1062.0" text-anchor="middle" font-size="11.5" fill="#334155">append-only + CHECK</text>
+<rect x="840" y="992" width="300" height="92" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+<text x="990.0" y="1027.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Redis — estoque</text>
+<text x="990.0" y="1046.0" text-anchor="middle" font-size="11.5" fill="#334155">1ª barreira: Lua atômico</text>
+<text x="990.0" y="1062.0" text-anchor="middle" font-size="11.5" fill="#334155">TTL 10 min · fail-closed</text>
+<rect x="840" y="1120" width="300" height="86" rx="10" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.6"/>
+<text x="990.0" y="1152.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Reconciliação</text>
+<text x="990.0" y="1171.0" text-anchor="middle" font-size="11.5" fill="#334155">Redis × Postgres</text>
+<text x="990.0" y="1187.0" text-anchor="middle" font-size="11.5" fill="#334155">desvio ≠ 0 → alarme</text>
+<path d="M 595 902 L 595 992" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="603" y="950" text-anchor="start" font-size="10.5" fill="#475569">confirma</text>
+<path d="M 760 838 L 810 838 L 810 992" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 990 1120 L 990 1084" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<path d="M 840 1163 L 800 1163 L 800 1074 L 760 1074" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="24" y="1272" width="1192" height="290" rx="16" fill="#fcfcfd" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="44" y="1298" font-size="12" font-weight="600" letter-spacing="1.3" fill="#64748b">5 · PEDIDO, PAGAMENTO E INGRESSO</text>
+<rect x="60" y="1312" width="300" height="88" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="1.6"/>
+<text x="210.0" y="1345.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">PSP / Pix</text>
+<text x="210.0" y="1364.0" text-anchor="middle" font-size="11.5" fill="#334155">idempotency-key</text>
+<text x="210.0" y="1380.0" text-anchor="middle" font-size="11.5" fill="#334155">webhook + conciliação</text>
+<rect x="430" y="1312" width="330" height="88" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="1.6"/>
+<text x="595.0" y="1345.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Order service</text>
+<text x="595.0" y="1364.0" text-anchor="middle" font-size="11.5" fill="#334155">máquina de estados</text>
+<text x="595.0" y="1380.0" text-anchor="middle" font-size="11.5" fill="#334155">idempotente · outbox</text>
+<rect x="840" y="1312" width="300" height="88" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.6"/>
+<text x="990.0" y="1345.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Event log / outbox</text>
+<text x="990.0" y="1364.0" text-anchor="middle" font-size="11.5" fill="#334155">durável antes do ACK</text>
+<text x="990.0" y="1380.0" text-anchor="middle" font-size="11.5" fill="#334155">RPO 0 se pago</text>
+<rect x="430" y="1428" width="330" height="80" rx="10" fill="#fdf2f8" stroke="#db2777" stroke-width="1.6"/>
+<text x="595.0" y="1465.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Emissão de ingresso</text>
+<text x="595.0" y="1484.0" text-anchor="middle" font-size="11.5" fill="#334155">serial único · QR assinado</text>
+<rect x="60" y="1428" width="300" height="80" rx="10" fill="#eef2ff" stroke="#6366f1" stroke-width="1.6"/>
+<text x="210.0" y="1465.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Entrega</text>
+<text x="210.0" y="1484.0" text-anchor="middle" font-size="11.5" fill="#334155">e-mail · app do fã</text>
+<path d="M 430 1344 L 360 1344" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="395" y="1336" text-anchor="middle" font-size="10.5" fill="#475569">cobra</text>
+<path d="M 360 1374 L 430 1374" fill="none" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="395" y="1388" text-anchor="middle" font-size="10.5" fill="#475569">webhook</text>
+<path d="M 760 1344 L 840 1344" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="800" y="1336" text-anchor="middle" font-size="10.5" fill="#475569">publica</text>
+<path d="M 595 1400 L 595 1428" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="603" y="1420" text-anchor="start" font-size="10.5" fill="#475569">PAID</text>
+<path d="M 430 1468 L 360 1468" fill="none" stroke="#64748b" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="395" y="1460" text-anchor="middle" font-size="10.5" fill="#475569">envia</text>
+<rect x="24" y="1582" width="1192" height="150" rx="16" fill="#fcfcfd" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="44" y="1608" font-size="12" font-weight="600" letter-spacing="1.3" fill="#64748b">6 · OPERAÇÃO E PROTEÇÃO — TRANSVERSAL ÀS CAMADAS</text>
+<rect x="60" y="1616" width="340" height="86" rx="10" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.6"/>
+<text x="230.0" y="1648.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Observabilidade</text>
+<text x="230.0" y="1667.0" text-anchor="middle" font-size="11.5" fill="#334155">SLO · p99 · taxa de admissão</text>
+<text x="230.0" y="1683.0" text-anchor="middle" font-size="11.5" fill="#334155">alarme oversell &gt; 0</text>
+<rect x="430" y="1616" width="330" height="86" rx="10" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.6"/>
+<text x="595.0" y="1648.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Kill switch</text>
+<text x="595.0" y="1667.0" text-anchor="middle" font-size="11.5" fill="#334155">pausa admissão</text>
+<text x="595.0" y="1683.0" text-anchor="middle" font-size="11.5" fill="#334155">não toca pedidos pagos</text>
+<rect x="840" y="1616" width="300" height="86" rx="10" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.6"/>
+<text x="990.0" y="1648.0" text-anchor="middle" font-size="14.5" font-weight="600" fill="#0f172a">Anti-fraude</text>
+<text x="990.0" y="1667.0" text-anchor="middle" font-size="11.5" fill="#334155">limite CPF/conta/dispositivo</text>
+<text x="990.0" y="1683.0" text-anchor="middle" font-size="11.5" fill="#334155">revisão pós-compra</text>
+<rect x="44" y="1776" width="26" height="14" rx="4" fill="#eef2ff" stroke="#6366f1" stroke-width="1.4"/>
+<text x="78" y="1788" font-size="11.5" fill="#475569">borda / clientes</text>
+<rect x="211.2" y="1776" width="26" height="14" rx="4" fill="#fff7ed" stroke="#f97316" stroke-width="1.4"/>
+<text x="245.2" y="1788" font-size="11.5" fill="#475569">fila e admissão</text>
+<rect x="372.2" y="1776" width="26" height="14" rx="4" fill="#ecfdf5" stroke="#10b981" stroke-width="1.4"/>
+<text x="406.2" y="1788" font-size="11.5" fill="#475569">aplicação</text>
+<rect x="496.0" y="1776" width="26" height="14" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+<text x="530.0" y="1788" font-size="11.5" fill="#475569">dado durável</text>
+<rect x="638.4" y="1776" width="26" height="14" rx="4" fill="#fdf2f8" stroke="#db2777" stroke-width="1.4"/>
+<text x="672.4" y="1788" font-size="11.5" fill="#475569">pagamento</text>
+<rect x="762.2" y="1776" width="26" height="14" rx="4" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="796.2" y="1788" font-size="11.5" fill="#475569">operação</text>
+<text x="1196" y="1788" text-anchor="end" font-size="11" fill="#94a3b8">seta cheia = fluxo · tracejado = leitura / assíncrono</text>
+</svg>
